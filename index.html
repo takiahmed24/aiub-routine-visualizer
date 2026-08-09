@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIUB Fall 2026–2027 Routine Visualizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #121214;
+      --bg-card: rgba(26, 26, 30, 0.75);
+      --border-card: rgba(255, 255, 255, 0.08);
+      --accent-cyan: #00f2fe;
+      --accent-blue: #4facfe;
+      --accent-purple: #7f00ff;
+      --accent-rose: #ff0844;
+      --text-main: #f0f2f5;
+      --text-muted: #a0a5b5;
+      --slot-bg: rgba(255, 255, 255, 0.03);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-dark);
+      background-image: 
+        radial-gradient(at 10% 10%, rgba(0, 242, 254, 0.08) 0px, transparent 50%),
+        radial-gradient(at 90% 90%, rgba(127, 0, 255, 0.08) 0px, transparent 50%);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    /* Glassmorphic Navbar */
+    header {
+      background: rgba(18, 18, 20, 0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-card);
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-blue));
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      color: #000;
+      font-size: 1.2rem;
+      box-shadow: 0 4px 15px rgba(0, 242, 254, 0.3);
+    }
+
+    .brand-title h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-title p {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .credit-badge {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-card);
+      padding: 0.4rem 1rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .credit-badge span.count {
+      color: var(--accent-cyan);
+      font-size: 1rem;
+    }
+
+    .btn-copy {
+      background: linear-gradient(135deg, #00f2fe, #4facfe);
+      color: #000;
+      font-weight: 700;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 15px rgba(79, 172, 254, 0.3);
+    }
+
+    .btn-copy:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 242, 254, 0.4);
+    }
+
+    /* Container Layout */
+    .app-layout {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 1.5rem;
+      padding: 1.5rem 2rem;
+      flex: 1;
+      height: calc(100vh - 73px);
+    }
+
+    /* Sidebar Controls */
+    .sidebar {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-card);
+      border-radius: 16px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      overflow-y: auto;
+    }
+
+    .section-header {
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+    }
+
+    .preset-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-card);
+      color: var(--text-main);
+      padding: 0.6rem;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.2s;
+    }
+
+    .preset-btn:hover, .preset-btn.active {
+      background: rgba(0, 242, 254, 0.15);
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+    }
+
+    .course-accordion {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .course-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-card);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .course-title-btn {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: var(--text-main);
+      padding: 0.8rem 1rem;
+      text-align: left;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .course-title-btn:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .sections-list {
+      padding: 0.5rem 1rem 0.8rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      border-top: 1px solid var(--border-card);
+    }
+
+    .sec-item {
+      background: rgba(0, 0, 0, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      padding: 0.6rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+    }
+
+    .sec-info strong {
+      color: var(--accent-cyan);
+    }
+
+    .sec-info p {
+      color: var(--text-muted);
+      font-size: 0.7rem;
+      margin-top: 2px;
+    }
+
+    .btn-add {
+      background: rgba(79, 172, 254, 0.2);
+      border: 1px solid var(--accent-blue);
+      color: var(--accent-blue);
+      padding: 0.3rem 0.6rem;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-add:hover {
+      background: var(--accent-blue);
+      color: #000;
+    }
+
+    .btn-add.selected {
+      background: var(--accent-rose);
+      border-color: var(--accent-rose);
+      color: #fff;
+    }
+
+    /* Timetable Column */
+    .timetable-wrapper {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-card);
+      border-radius: 16px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .timetable-grid {
+      display: grid;
+      grid-template-columns: 80px repeat(5, 1fr);
+      grid-template-rows: 40px repeat(19, 32px);
+      gap: 1px;
+      background: var(--border-card);
+      border-radius: 12px;
+      overflow: auto;
+      flex: 1;
+    }
+
+    .time-head, .day-head {
+      background: rgba(20, 20, 25, 0.9);
+      display: grid;
+      place-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      font-family: 'Outfit', sans-serif;
+    }
+
+    .time-slot {
+      background: var(--bg-dark);
+      display: grid;
+      place-items: center;
+      font-size: 0.7rem;
+      color: var(--text-muted);
+    }
+
+    .grid-cell {
+      background: var(--slot-bg);
+      position: relative;
+    }
+
+    /* Rendered Class Slot Blocks */
+    .class-block {
+      border-radius: 8px;
+      padding: 0.4rem 0.6rem;
+      font-size: 0.75rem;
+      z-index: 10;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+      margin: 2px;
+      overflow: hidden;
+    }
+
+    .class-block:hover {
+      transform: scale(1.02);
+      z-index: 20;
+    }
+
+    .class-block.color-1 { background: linear-gradient(135deg, rgba(0, 242, 254, 0.85), rgba(79, 172, 254, 0.85)); color: #000; }
+    .class-block.color-2 { background: linear-gradient(135deg, rgba(127, 0, 255, 0.85), rgba(225, 0, 255, 0.85)); }
+    .class-block.color-3 { background: linear-gradient(135deg, rgba(255, 81, 47, 0.85), rgba(240, 152, 25, 0.85)); }
+    .class-block.color-4 { background: linear-gradient(135deg, rgba(17, 153, 142, 0.85), rgba(56, 239, 125, 0.85)); color: #000; }
+    .class-block.color-5 { background: linear-gradient(135deg, rgba(238, 9, 121, 0.85), rgba(255, 106, 0, 0.85)); }
+
+    .class-block .c-code { font-weight: 700; font-family: 'Outfit', sans-serif; }
+    .class-block .c-details { font-size: 0.65rem; opacity: 0.9; }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: var(--accent-cyan);
+      color: #000;
+      padding: 0.8rem 1.5rem;
+      border-radius: 10px;
+      font-weight: 700;
+      box-shadow: 0 10px 25px rgba(0, 242, 254, 0.4);
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+      z-index: 1000;
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <div class="brand-icon">AIUB</div>
+      <div class="brand-title">
+        <h1>Fall 2026–2027 Schedule Builder</h1>
+        <p>Interactive Routine Conflict Solver & Seat Checker</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <div class="credit-badge">
+        Total Credits: <span class="count" id="credit-count">0</span> / 13 CR
+      </div>
+      <div class="credit-badge" style="border-color: rgba(0, 242, 254, 0.3);">
+        🟢 Total Seats Free: <span class="count" id="seats-free-count" style="color: var(--accent-cyan);">0</span>
+      </div>
+      <button class="btn-copy" id="btn-copy-ids">📋 Copy Class IDs</button>
+    </div>
+  </header>
+
+  <main class="app-layout">
+    <!-- Left Sidebar Controls -->
+    <aside class="sidebar">
+      <div>
+        <div class="section-header" style="color: var(--accent-blue);">⏰ 10:20 AM Start Routines (No 8:00 AM)</div>
+        <div class="preset-grid" style="margin-bottom: 1rem;">
+          <button class="preset-btn" onclick="loadPreset('L1', this)">Late A (12 CR)</button>
+          <button class="preset-btn" onclick="loadPreset('L2', this)">Late B (12 CR)</button>
+          <button class="preset-btn" onclick="loadPreset('L3', this)">Late C (12 CR)</button>
+          <button class="preset-btn" onclick="loadPreset('L13', this)">Late (13 CR)</button>
+        </div>
+
+        <div class="section-header" style="color: var(--accent-cyan);">☀️ Early Morning Routines (Ends 12:40 PM)</div>
+        <div class="preset-grid" style="margin-bottom: 1rem;">
+          <button class="preset-btn" onclick="loadPreset('M1', this)">Morning A (12 CR)</button>
+          <button class="preset-btn" onclick="loadPreset('M2', this)">Morning B (12 CR)</button>
+          <button class="preset-btn" onclick="loadPreset('M3', this)">Morning C (12 CR)</button>
+          <button class="preset-btn" onclick="loadPreset('M13', this)">Morning (13 CR)</button>
+        </div>
+
+        <div class="section-header">Compact Routines (No-Gap)</div>
+        <div class="preset-grid">
+          <button class="preset-btn active" onclick="loadPreset('A', this)">Compact A (12 CR)</button>
+          <button class="preset-btn" onclick="loadPreset('B', this)">Compact B (12 CR)</button>
+          <button class="preset-btn" onclick="loadPreset('C', this)">Compact C (13 CR)</button>
+          <button class="preset-btn" onclick="loadPreset('D', this)">Compact D (13 CR)</button>
+        </div>
+      </div>
+
+      <div>
+        <div class="section-header">Unlocked Courses & Sections</div>
+        <div class="course-accordion" id="course-accordion">
+          <!-- Dynamically filled by JS -->
+        </div>
+      </div>
+    </aside>
+
+    <!-- Timetable Column -->
+    <section class="timetable-wrapper">
+      <div class="timetable-grid" id="timetable-grid">
+        <!-- Grid Header & Cells generated by JS -->
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast">Class IDs copied to clipboard!</div>
+
+  <script src="data.js"></script>
+  <script>
+    // State management
+    let selectedSections = [];
+
+    const PRESETS = {
+      'A': ['02447', '02086', '01558', '01069'], // 12 CR Compact
+      'B': ['02447', '02088', '01558', '01069'], // 12 CR Compact
+      'C': ['02447', '02086', '01558', '01069', '02201'], // 13 CR Compact
+      'D': ['02447', '02088', '01558', '01069', '02207'], // 13 CR Compact
+      'M1': ['02075', '01776', '01041', '01066'], // 12 CR Early Morning (Ends 12:40 PM)
+      'M2': ['02075', '01552', '01041', '01066'], // 12 CR Early Morning (Ends 12:40 PM)
+      'M3': ['01913', '01776', '01041', '01066'], // 12 CR Early Morning (Ends 12:40 PM)
+      'M13': ['02086', '01556', '01037', '01062', '02201'], // 13 CR Morning
+      'L1': ['02086', '01556', '01041', '01066'], // 12 CR 10:20 AM Start (No 8:00 AM)
+      'L2': ['02088', '01556', '01041', '01066'], // 12 CR 10:20 AM Start (No 8:00 AM)
+      'L3': ['02080', '01556', '01041', '01066'], // 12 CR 10:20 AM Start (No 8:00 AM)
+      'L13': ['02447', '02086', '01558', '01045', '02201'] // 13 CR Late Start
+    };
+
+    const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday'];
+    const TIME_SLOTS = [];
+    for (let h = 8; h <= 17; h++) {
+      TIME_SLOTS.push({ hour: h, min: 0, label: `${h % 12 || 12}:00 ${h >= 12 ? 'PM' : 'AM'}` });
+      if (h < 17) {
+        TIME_SLOTS.push({ hour: h, min: 30, label: `${h % 12 || 12}:30 ${h >= 12 ? 'PM' : 'AM'}` });
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      buildCourseAccordion();
+      buildTimetableGrid();
+      loadPreset('A');
+
+      document.getElementById('btn-copy-ids').addEventListener('click', copyClassIDs);
+    });
+
+    function buildCourseAccordion() {
+      const acc = document.getElementById('course-accordion');
+      acc.innerHTML = '';
+
+      Object.values(window.AIUB_COURSE_DATA).forEach(course => {
+        const card = document.createElement('div');
+        card.className = 'course-card';
+
+        const openCount = course.sections.filter(s => s.available_seats > 0).length;
+
+        card.innerHTML = `
+          <button class="course-title-btn" onclick="toggleAccordion(this)">
+            <span>${course.code} - ${course.name} (${course.credits} CR)</span>
+            <span style="color: var(--accent-cyan); font-size: 0.75rem;">${openCount} open</span>
+          </button>
+          <div class="sections-list" style="display: none;">
+            ${course.sections.map(sec => `
+              <div class="sec-item">
+                <div class="sec-info">
+                  <strong>ID: ${sec.class_id} ${sec.title.match(/\[(.*?)\]/)?.[0] || ''}</strong>
+                  <p>${sec.available_seats} seats left | ${sec.schedule_raw.split('|')[0]}</p>
+                </div>
+                <button class="btn-add" id="btn-sec-${sec.class_id}" onclick="toggleSection('${sec.class_id}')">Add</button>
+              </div>
+            `).join('')}
+          </div>
+        `;
+        acc.appendChild(card);
+      });
+    }
+
+    function toggleAccordion(btn) {
+      const list = btn.nextElementSibling;
+      list.style.display = list.style.display === 'none' ? 'flex' : 'none';
+    }
+
+    function buildTimetableGrid() {
+      const grid = document.getElementById('timetable-grid');
+      grid.innerHTML = '';
+
+      // Header row
+      const corner = document.createElement('div');
+      corner.className = 'time-head';
+      corner.textContent = 'Time';
+      grid.appendChild(corner);
+
+      DAYS.forEach(day => {
+        const dh = document.createElement('div');
+        dh.className = 'day-head';
+        dh.textContent = day;
+        grid.appendChild(dh);
+      });
+
+      // Time rows
+      TIME_SLOTS.forEach(slot => {
+        const th = document.createElement('div');
+        th.className = 'time-slot';
+        th.textContent = slot.label;
+        grid.appendChild(th);
+
+        DAYS.forEach(day => {
+          const cell = document.createElement('div');
+          cell.className = 'grid-cell';
+          cell.id = `cell-${day}-${slot.hour}-${slot.min}`;
+          grid.appendChild(cell);
+        });
+      });
+    }
+
+    function findSectionByID(classID) {
+      for (const course of Object.values(window.AIUB_COURSE_DATA)) {
+        const sec = course.sections.find(s => s.class_id === classID);
+        if (sec) return { course, section: sec };
+      }
+      return null;
+    }
+
+    function toggleSection(classID) {
+      const idx = selectedSections.indexOf(classID);
+      if (idx >= 0) {
+        selectedSections.splice(idx, 1);
+      } else {
+        selectedSections.push(classID);
+      }
+      updateUI();
+    }
+
+    function loadPreset(key, btnEl) {
+      selectedSections = [...PRESETS[key]];
+      document.querySelectorAll('.preset-btn').forEach(btn => btn.classList.remove('active'));
+      if (btnEl) {
+        btnEl.classList.add('active');
+      } else {
+        const btns = document.querySelectorAll('.preset-btn');
+        if (key === 'A' && btns[0]) btns[0].classList.add('active');
+        if (key === 'B' && btns[1]) btns[1].classList.add('active');
+        if (key === 'C' && btns[2]) btns[2].classList.add('active');
+        if (key === 'D' && btns[3]) btns[3].classList.add('active');
+      }
+      updateUI();
+    }
+
+    function updateUI() {
+      // Clear timetable blocks
+      document.querySelectorAll('.class-block').forEach(b => b.remove());
+
+      // Update button states
+      document.querySelectorAll('.btn-add').forEach(btn => {
+        const id = btn.id.replace('btn-sec-', '');
+        if (selectedSections.includes(id)) {
+          btn.textContent = 'Remove';
+          btn.classList.add('selected');
+        } else {
+          btn.textContent = 'Add';
+          btn.classList.remove('selected');
+        }
+      });
+
+      let totalCredits = 0;
+      const colorMap = {};
+      let colorIdx = 1;
+
+      selectedSections.forEach(id => {
+        const item = findSectionByID(id);
+        if (!item) return;
+
+        const { course, section } = item;
+        totalCredits += course.credits;
+
+        if (!colorMap[course.code]) {
+          colorMap[course.code] = (colorIdx % 5) + 1;
+          colorIdx++;
+        }
+
+        const colorClass = `color-${colorMap[course.code]}`;
+
+        section.slots.forEach(slot => {
+          // Render block on day column
+          const dayIdx = DAYS.indexOf(slot.day);
+          if (dayIdx < 0) return;
+
+          // 8:00 AM = 480 mins. Each row = 30 mins. Header = row 1.
+          const startRow = Math.floor((slot.start_min - 480) / 30) + 2;
+          const endRow = Math.ceil((slot.end_min - 480) / 30) + 2;
+
+          if (startRow < 2) return;
+
+          const block = document.createElement('div');
+          block.className = `class-block ${colorClass}`;
+          block.style.gridColumn = `${dayIdx + 2}`;
+          block.style.gridRow = `${startRow} / ${endRow}`;
+
+          block.innerHTML = `
+            <div class="c-code">${course.name} [${section.title.match(/\[(.*?)\]/)?.[1] || ''}]</div>
+            <div class="c-details">${course.code} (${slot.type}) | Class ID: ${section.class_id}</div>
+            <div class="c-details" style="font-weight:700; color: #fff;">🟢 ${section.available_seats} Seats Free (${section.count}/${section.capacity})</div>
+            <div class="c-details">${slot.start_time} - ${slot.end_time} (${slot.room})</div>
+          `;
+
+          document.getElementById('timetable-grid').appendChild(block);
+        });
+      });
+
+      document.getElementById('credit-count').textContent = totalCredits;
+
+      let totalSeatsFree = 0;
+      selectedSections.forEach(id => {
+        const item = findSectionByID(id);
+        if (item) totalSeatsFree += item.section.available_seats;
+      });
+      document.getElementById('seats-free-count').textContent = totalSeatsFree;
+    }
+
+    function copyClassIDs() {
+      const text = selectedSections.join(', ');
+      navigator.clipboard.writeText(text).then(() => {
+        const toast = document.getElementById('toast');
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 3000);
+      });
+    }
+  </script>
+</body>
+</html>
