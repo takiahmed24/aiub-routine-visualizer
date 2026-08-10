@@ -9,8 +9,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [A]",
         "status": "Open",
         "capacity": 40,
-        "count": 21,
-        "available_seats": 19,
+        "count": 27,
+        "available_seats": 13,
         "schedule_raw": "Theory Sunday 8:00 AM 10:00 AM 9401 Lab Tuesday 8:00 AM 10:20 AM DS0406",
         "slots": [
           {
@@ -67,8 +67,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [C]",
         "status": "Open",
         "capacity": 40,
-        "count": 33,
-        "available_seats": 7,
+        "count": 38,
+        "available_seats": 2,
         "schedule_raw": "Theory Tuesday 12:40 PM 2:40 PM 9401 Lab Sunday 12:40 PM 3:00 PM DS0406",
         "slots": [
           {
@@ -96,8 +96,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [D]",
         "status": "Open",
         "capacity": 40,
-        "count": 13,
-        "available_seats": 27,
+        "count": 29,
+        "available_seats": 11,
         "schedule_raw": "Theory Wednesday 3:00 PM 5:00 PM 9401 Lab Monday 3:00 PM 5:20 PM DS0406",
         "slots": [
           {
@@ -154,8 +154,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [F]",
         "status": "Open",
         "capacity": 40,
-        "count": 33,
-        "available_seats": 7,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Monday 12:40 PM 2:40 PM 9401 Lab Wednesday 12:40 PM 3:00 PM DS0406",
         "slots": [
           {
@@ -183,8 +183,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [G]",
         "status": "Open",
         "capacity": 40,
-        "count": 9,
-        "available_seats": 31,
+        "count": 20,
+        "available_seats": 20,
         "schedule_raw": "Theory Tuesday 3:00 PM 5:00 PM 9401 Lab Sunday 3:00 PM 5:20 PM DS0406",
         "slots": [
           {
@@ -212,8 +212,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [H]",
         "status": "Open",
         "capacity": 40,
-        "count": 13,
-        "available_seats": 27,
+        "count": 29,
+        "available_seats": 11,
         "schedule_raw": "Theory Wednesday 12:40 PM 2:40 PM 9406 Lab Monday 12:40 PM 3:00 PM DS0406",
         "slots": [
           {
@@ -241,8 +241,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [I]",
         "status": "Open",
         "capacity": 40,
-        "count": 16,
-        "available_seats": 24,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Sunday 12:40 PM 2:40 PM 9401 Lab Tuesday 12:40 PM 3:00 PM DS0308",
         "slots": [
           {
@@ -270,8 +270,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [J]",
         "status": "Open",
         "capacity": 40,
-        "count": 11,
-        "available_seats": 29,
+        "count": 19,
+        "available_seats": 21,
         "schedule_raw": "Theory Monday 3:00 PM 5:00 PM 9401 Lab Wednesday 3:00 PM 5:20 PM DS0406",
         "slots": [
           {
@@ -299,8 +299,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [K]",
         "status": "Open",
         "capacity": 40,
-        "count": 5,
-        "available_seats": 35,
+        "count": 2,
+        "available_seats": 38,
         "schedule_raw": "Theory Tuesday 8:00 AM 10:00 AM 9401 Lab Sunday 8:00 AM 10:20 AM DS0406",
         "slots": [
           {
@@ -328,8 +328,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [L]",
         "status": "Open",
         "capacity": 40,
-        "count": 25,
-        "available_seats": 15,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Wednesday 10:20 AM 12:20 PM 9401 Lab Monday 10:20 AM 12:40 PM DS0406",
         "slots": [
           {
@@ -357,8 +357,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [M]",
         "status": "Open",
         "capacity": 40,
-        "count": 12,
-        "available_seats": 28,
+        "count": 10,
+        "available_seats": 30,
         "schedule_raw": "Theory Sunday 3:00 PM 5:00 PM 9401 Lab Tuesday 3:00 PM 5:20 PM DS0406",
         "slots": [
           {
@@ -386,8 +386,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [N]",
         "status": "Open",
         "capacity": 40,
-        "count": 9,
-        "available_seats": 31,
+        "count": 6,
+        "available_seats": 34,
         "schedule_raw": "Theory Monday 8:00 AM 10:00 AM 9401 Lab Wednesday 8:00 AM 10:20 AM DS0406",
         "slots": [
           {
@@ -415,8 +415,8 @@ window.AIUB_COURSE_DATA = {
         "title": "DATA COMMUNICATION [O]",
         "status": "Open",
         "capacity": 40,
-        "count": 19,
-        "available_seats": 21,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Tuesday 10:20 AM 12:20 PM 9401 Lab Sunday 10:20 AM 12:40 PM DS0406",
         "slots": [
           {
@@ -480,8 +480,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [A]",
         "status": "Open",
         "capacity": 40,
-        "count": 40,
-        "available_seats": 0,
+        "count": 38,
+        "available_seats": 2,
         "schedule_raw": "Theory Sunday 10:20 AM 12:20 PM 9404 Lab Tuesday 10:20 AM 12:40 PM DN0310",
         "slots": [
           {
@@ -567,8 +567,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [D]",
         "status": "Open",
         "capacity": 40,
-        "count": 6,
-        "available_seats": 34,
+        "count": 18,
+        "available_seats": 22,
         "schedule_raw": "Theory Wednesday 8:00 AM 10:00 AM 9404 Lab Monday 8:00 AM 10:20 AM DN0310",
         "slots": [
           {
@@ -596,8 +596,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [E]",
         "status": "Open",
         "capacity": 40,
-        "count": 37,
-        "available_seats": 3,
+        "count": 36,
+        "available_seats": 4,
         "schedule_raw": "Theory Sunday 12:40 PM 2:40 PM 9404 Lab Tuesday 12:40 PM 3:00 PM DN0310",
         "slots": [
           {
@@ -625,8 +625,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [F]",
         "status": "Open",
         "capacity": 40,
-        "count": 24,
-        "available_seats": 16,
+        "count": 29,
+        "available_seats": 11,
         "schedule_raw": "Theory Monday 3:00 PM 5:00 PM 9404 Lab Wednesday 3:00 PM 5:20 PM DN0310",
         "slots": [
           {
@@ -654,8 +654,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [G]",
         "status": "Open",
         "capacity": 40,
-        "count": 3,
-        "available_seats": 37,
+        "count": 4,
+        "available_seats": 36,
         "schedule_raw": "Theory Tuesday 8:00 AM 10:00 AM 9404 Lab Sunday 8:00 AM 10:20 AM DN0309",
         "slots": [
           {
@@ -683,8 +683,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [H]",
         "status": "Open",
         "capacity": 40,
-        "count": 15,
-        "available_seats": 25,
+        "count": 34,
+        "available_seats": 6,
         "schedule_raw": "Theory Wednesday 10:20 AM 12:20 PM 9404 Lab Monday 10:20 AM 12:40 PM DN0310",
         "slots": [
           {
@@ -712,8 +712,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [I]",
         "status": "Open",
         "capacity": 40,
-        "count": 7,
-        "available_seats": 33,
+        "count": 11,
+        "available_seats": 29,
         "schedule_raw": "Theory Sunday 3:00 PM 5:00 PM 9404 Lab Tuesday 3:00 PM 5:20 PM DN0310",
         "slots": [
           {
@@ -741,8 +741,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [J]",
         "status": "Open",
         "capacity": 40,
-        "count": 15,
-        "available_seats": 25,
+        "count": 30,
+        "available_seats": 10,
         "schedule_raw": "Theory Monday 8:00 AM 10:00 AM 9404 Lab Wednesday 8:00 AM 10:20 AM DN0310",
         "slots": [
           {
@@ -770,8 +770,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [K]",
         "status": "Open",
         "capacity": 40,
-        "count": 9,
-        "available_seats": 31,
+        "count": 22,
+        "available_seats": 18,
         "schedule_raw": "Theory Tuesday 10:20 AM 12:20 PM 9404 Lab Sunday 10:20 AM 12:40 PM DN0310",
         "slots": [
           {
@@ -799,8 +799,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [L]",
         "status": "Open",
         "capacity": 40,
-        "count": 7,
-        "available_seats": 33,
+        "count": 10,
+        "available_seats": 30,
         "schedule_raw": "Theory Wednesday 12:40 PM 2:40 PM 9404 Lab Monday 12:40 PM 3:00 PM DN0310",
         "slots": [
           {
@@ -828,8 +828,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [M]",
         "status": "Open",
         "capacity": 40,
-        "count": 10,
-        "available_seats": 30,
+        "count": 14,
+        "available_seats": 26,
         "schedule_raw": "Theory Sunday 8:00 AM 10:00 AM 9405 Lab Tuesday 8:00 AM 10:20 AM DN0310",
         "slots": [
           {
@@ -857,8 +857,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [N]",
         "status": "Open",
         "capacity": 40,
-        "count": 16,
-        "available_seats": 24,
+        "count": 27,
+        "available_seats": 13,
         "schedule_raw": "Theory Monday 10:20 AM 12:20 PM 9405 Lab Wednesday 10:20 AM 12:40 PM DN0310",
         "slots": [
           {
@@ -886,8 +886,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [O]",
         "status": "Open",
         "capacity": 40,
-        "count": 5,
-        "available_seats": 35,
+        "count": 8,
+        "available_seats": 32,
         "schedule_raw": "Theory Tuesday 12:40 PM 2:40 PM 9405 Lab Sunday 12:40 PM 3:00 PM DN0310",
         "slots": [
           {
@@ -915,8 +915,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [P]",
         "status": "Open",
         "capacity": 40,
-        "count": 11,
-        "available_seats": 29,
+        "count": 5,
+        "available_seats": 35,
         "schedule_raw": "Theory Wednesday 3:00 PM 5:00 PM 9405 Lab Monday 3:00 PM 5:20 PM DN0310",
         "slots": [
           {
@@ -944,8 +944,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [Q]",
         "status": "Open",
         "capacity": 40,
-        "count": 22,
-        "available_seats": 18,
+        "count": 33,
+        "available_seats": 7,
         "schedule_raw": "Theory Sunday 10:20 AM 12:20 PM 9405 Lab Tuesday 10:20 AM 12:40 PM DS0308",
         "slots": [
           {
@@ -973,8 +973,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [R]",
         "status": "Open",
         "capacity": 40,
-        "count": 3,
-        "available_seats": 37,
+        "count": 14,
+        "available_seats": 26,
         "schedule_raw": "Theory Monday 12:40 PM 2:40 PM 9405 Lab Wednesday 12:40 PM 3:00 PM DS0308",
         "slots": [
           {
@@ -1002,8 +1002,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [S]",
         "status": "Open",
         "capacity": 40,
-        "count": 4,
-        "available_seats": 36,
+        "count": 7,
+        "available_seats": 33,
         "schedule_raw": "Theory Tuesday 3:00 PM 5:00 PM 9405 Lab Sunday 3:00 PM 5:20 PM DS0308",
         "slots": [
           {
@@ -1031,8 +1031,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [T]",
         "status": "Open",
         "capacity": 40,
-        "count": 4,
-        "available_seats": 36,
+        "count": 5,
+        "available_seats": 35,
         "schedule_raw": "Theory Wednesday 12:40 PM 2:40 PM 9401 Lab Monday 12:40 PM 3:00 PM DS0308",
         "slots": [
           {
@@ -1060,8 +1060,8 @@ window.AIUB_COURSE_DATA = {
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [U]",
         "status": "Open",
         "capacity": 40,
-        "count": 3,
-        "available_seats": 37,
+        "count": 6,
+        "available_seats": 34,
         "schedule_raw": "Theory Sunday 12:40 PM 2:40 PM 9405 Lab Tuesday 12:40 PM 3:00 PM DN0309",
         "slots": [
           {
@@ -1087,10 +1087,10 @@ window.AIUB_COURSE_DATA = {
       {
         "class_id": "02090",
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [V]",
-        "status": "Reserved",
+        "status": "Open",
         "capacity": 40,
-        "count": 0,
-        "available_seats": 40,
+        "count": 2,
+        "available_seats": 38,
         "schedule_raw": "Theory Monday 3:00 PM 5:00 PM 9405 Lab Wednesday 3:00 PM 5:20 PM DN0309",
         "slots": [
           {
@@ -1116,10 +1116,10 @@ window.AIUB_COURSE_DATA = {
       {
         "class_id": "02091",
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [W]",
-        "status": "Reserved",
+        "status": "Open",
         "capacity": 40,
-        "count": 0,
-        "available_seats": 40,
+        "count": 2,
+        "available_seats": 38,
         "schedule_raw": "Theory Sunday 8:00 AM 10:00 AM 9403 Lab Tuesday 8:00 AM 10:20 AM DS0308",
         "slots": [
           {
@@ -1145,10 +1145,10 @@ window.AIUB_COURSE_DATA = {
       {
         "class_id": "02092",
         "title": "MICROPROCESSOR AND EMBEDDED SYSTEMS [X]",
-        "status": "Reserved",
+        "status": "Open",
         "capacity": 40,
-        "count": 0,
-        "available_seats": 40,
+        "count": 3,
+        "available_seats": 37,
         "schedule_raw": "Theory Wednesday 10:20 AM 12:20 PM 9405 Lab Monday 10:20 AM 12:40 PM DN0309",
         "slots": [
           {
@@ -1183,8 +1183,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [A]",
         "status": "Open",
         "capacity": 40,
-        "count": 36,
-        "available_seats": 4,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Monday 3:00 PM 5:00 PM 9307 Lab Wednesday 3:00 PM 5:20 PM DS0207",
         "slots": [
           {
@@ -1270,8 +1270,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [D]",
         "status": "Open",
         "capacity": 40,
-        "count": 20,
-        "available_seats": 20,
+        "count": 35,
+        "available_seats": 5,
         "schedule_raw": "Theory Monday 3:00 PM 5:00 PM 9310 Lab Wednesday 3:00 PM 5:20 PM DS0205",
         "slots": [
           {
@@ -1299,8 +1299,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [E]",
         "status": "Open",
         "capacity": 40,
-        "count": 27,
-        "available_seats": 13,
+        "count": 22,
+        "available_seats": 18,
         "schedule_raw": "Theory Monday 8:00 AM 10:00 AM 9307 Lab Wednesday 8:00 AM 10:20 AM DS0208",
         "slots": [
           {
@@ -1328,8 +1328,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [F]",
         "status": "Open",
         "capacity": 40,
-        "count": 36,
-        "available_seats": 4,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Tuesday 10:20 AM 12:20 PM 9307 Lab Sunday 10:20 AM 12:40 PM DS0206",
         "slots": [
           {
@@ -1386,8 +1386,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [H]",
         "status": "Open",
         "capacity": 40,
-        "count": 16,
-        "available_seats": 24,
+        "count": 26,
+        "available_seats": 14,
         "schedule_raw": "Theory Sunday 8:00 AM 10:00 AM 9308 Lab Tuesday 8:00 AM 10:20 AM DS0208",
         "slots": [
           {
@@ -1415,8 +1415,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [I]",
         "status": "Open",
         "capacity": 40,
-        "count": 37,
-        "available_seats": 3,
+        "count": 38,
+        "available_seats": 2,
         "schedule_raw": "Theory Monday 10:20 AM 12:20 PM 9308 Lab Wednesday 10:20 AM 12:40 PM DS0208",
         "slots": [
           {
@@ -1444,8 +1444,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [J]",
         "status": "Open",
         "capacity": 40,
-        "count": 32,
-        "available_seats": 8,
+        "count": 36,
+        "available_seats": 4,
         "schedule_raw": "Theory Tuesday 12:40 PM 2:40 PM 9308 Lab Sunday 12:40 PM 3:00 PM DS0208",
         "slots": [
           {
@@ -1473,8 +1473,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [K]",
         "status": "Open",
         "capacity": 40,
-        "count": 4,
-        "available_seats": 36,
+        "count": 18,
+        "available_seats": 22,
         "schedule_raw": "Theory Wednesday 3:00 PM 5:00 PM 9308 Lab Monday 3:00 PM 5:20 PM DS0208",
         "slots": [
           {
@@ -1560,8 +1560,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [N]",
         "status": "Open",
         "capacity": 40,
-        "count": 18,
-        "available_seats": 22,
+        "count": 31,
+        "available_seats": 9,
         "schedule_raw": "Theory Tuesday 3:00 PM 5:00 PM 9308 Lab Sunday 3:00 PM 5:20 PM DS0207",
         "slots": [
           {
@@ -1589,8 +1589,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [O]",
         "status": "Open",
         "capacity": 40,
-        "count": 15,
-        "available_seats": 25,
+        "count": 34,
+        "available_seats": 6,
         "schedule_raw": "Theory Tuesday 10:20 AM 12:20 PM 9306 Lab Sunday 10:20 AM 12:40 PM DN0110",
         "slots": [
           {
@@ -1618,8 +1618,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [P]",
         "status": "Open",
         "capacity": 40,
-        "count": 23,
-        "available_seats": 17,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Sunday 12:40 PM 2:40 PM 9308 Lab Tuesday 12:40 PM 3:00 PM DS0208",
         "slots": [
           {
@@ -1647,8 +1647,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [Q]",
         "status": "Open",
         "capacity": 40,
-        "count": 19,
-        "available_seats": 21,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Monday 12:40 PM 2:40 PM 9203 Lab Wednesday 12:40 PM 3:00 PM DS0104",
         "slots": [
           {
@@ -1676,8 +1676,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [R]",
         "status": "Open",
         "capacity": 40,
-        "count": 13,
-        "available_seats": 27,
+        "count": 24,
+        "available_seats": 16,
         "schedule_raw": "Theory Wednesday 12:40 PM 2:40 PM 9308 Lab Monday 12:40 PM 3:00 PM DS0207",
         "slots": [
           {
@@ -1705,8 +1705,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [S]",
         "status": "Open",
         "capacity": 40,
-        "count": 4,
-        "available_seats": 36,
+        "count": 6,
+        "available_seats": 34,
         "schedule_raw": "Theory Sunday 8:00 AM 10:00 AM 9205 Lab Tuesday 8:00 AM 10:20 AM DS0106",
         "slots": [
           {
@@ -1734,8 +1734,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [T]",
         "status": "Open",
         "capacity": 40,
-        "count": 5,
-        "available_seats": 35,
+        "count": 9,
+        "available_seats": 31,
         "schedule_raw": "Theory Monday 8:00 AM 10:00 AM 9207 Lab Wednesday 8:00 AM 10:20 AM DS0108",
         "slots": [
           {
@@ -1763,8 +1763,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [U]",
         "status": "Open",
         "capacity": 40,
-        "count": 30,
-        "available_seats": 10,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Monday 10:20 AM 12:20 PM 9307 Lab Wednesday 10:20 AM 12:40 PM DS0207",
         "slots": [
           {
@@ -1792,8 +1792,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [V]",
         "status": "Open",
         "capacity": 40,
-        "count": 16,
-        "available_seats": 24,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Sunday 10:20 AM 12:20 PM 9203 Lab Tuesday 10:20 AM 12:40 PM DS0104",
         "slots": [
           {
@@ -1821,8 +1821,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [W]",
         "status": "Open",
         "capacity": 40,
-        "count": 18,
-        "available_seats": 22,
+        "count": 25,
+        "available_seats": 15,
         "schedule_raw": "Theory Monday 3:00 PM 5:00 PM 9212 Lab Wednesday 3:00 PM 5:20 PM DS0203",
         "slots": [
           {
@@ -1850,8 +1850,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [X]",
         "status": "Open",
         "capacity": 40,
-        "count": 0,
-        "available_seats": 40,
+        "count": 11,
+        "available_seats": 29,
         "schedule_raw": "Theory Tuesday 12:40 PM 2:40 PM 9212 Lab Sunday 12:40 PM 3:00 PM DN0112",
         "slots": [
           {
@@ -1879,8 +1879,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [Y]",
         "status": "Open",
         "capacity": 40,
-        "count": 2,
-        "available_seats": 38,
+        "count": 4,
+        "available_seats": 36,
         "schedule_raw": "Theory Wednesday 3:00 PM 5:00 PM 9212 Lab Monday 3:00 PM 5:20 PM DN0111",
         "slots": [
           {
@@ -1908,8 +1908,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [Z]",
         "status": "Open",
         "capacity": 40,
-        "count": 1,
-        "available_seats": 39,
+        "count": 3,
+        "available_seats": 37,
         "schedule_raw": "Theory Sunday 3:00 PM 5:00 PM 9305 Lab Thursday 3:00 PM 5:20 PM DS0203",
         "slots": [
           {
@@ -1995,8 +1995,8 @@ window.AIUB_COURSE_DATA = {
         "title": "WEB TECHNOLOGIES [MIS] [A]",
         "status": "Open",
         "capacity": 40,
-        "count": 4,
-        "available_seats": 36,
+        "count": 7,
+        "available_seats": 33,
         "schedule_raw": "Theory Monday 8:00 AM 9:30 AM 2101 Theory Wednesday 8:00 AM 9:30 AM 2101",
         "slots": [
           {
@@ -2060,8 +2060,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [B]",
         "status": "Open",
         "capacity": 40,
-        "count": 14,
-        "available_seats": 26,
+        "count": 22,
+        "available_seats": 18,
         "schedule_raw": "Theory Tuesday 3:00 PM 5:00 PM 9205 Lab Sunday 3:00 PM 5:20 PM DS0106",
         "slots": [
           {
@@ -2089,8 +2089,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [C]",
         "status": "Open",
         "capacity": 40,
-        "count": 6,
-        "available_seats": 34,
+        "count": 9,
+        "available_seats": 31,
         "schedule_raw": "Theory Wednesday 8:00 AM 10:00 AM 9205 Lab Monday 8:00 AM 10:20 AM DS0106",
         "slots": [
           {
@@ -2118,8 +2118,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [D]",
         "status": "Open",
         "capacity": 40,
-        "count": 17,
-        "available_seats": 23,
+        "count": 33,
+        "available_seats": 7,
         "schedule_raw": "Theory Sunday 12:40 PM 2:40 PM 9205 Lab Tuesday 12:40 PM 3:00 PM DS0106",
         "slots": [
           {
@@ -2147,8 +2147,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [E]",
         "status": "Open",
         "capacity": 40,
-        "count": 4,
-        "available_seats": 36,
+        "count": 8,
+        "available_seats": 32,
         "schedule_raw": "Theory Monday 3:00 PM 5:00 PM 9205 Lab Wednesday 3:00 PM 5:20 PM DS0106",
         "slots": [
           {
@@ -2176,8 +2176,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [F]",
         "status": "Open",
         "capacity": 40,
-        "count": 6,
-        "available_seats": 34,
+        "count": 8,
+        "available_seats": 32,
         "schedule_raw": "Theory Tuesday 8:00 AM 10:00 AM 9205 Lab Sunday 8:00 AM 10:20 AM DS0106",
         "slots": [
           {
@@ -2205,8 +2205,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [G]",
         "status": "Open",
         "capacity": 40,
-        "count": 25,
-        "available_seats": 15,
+        "count": 36,
+        "available_seats": 4,
         "schedule_raw": "Theory Wednesday 10:20 AM 12:20 PM 9205 Lab Monday 10:20 AM 12:40 PM DS0106",
         "slots": [
           {
@@ -2234,8 +2234,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [H]",
         "status": "Open",
         "capacity": 40,
-        "count": 5,
-        "available_seats": 35,
+        "count": 9,
+        "available_seats": 31,
         "schedule_raw": "Theory Sunday 3:00 PM 5:00 PM 9205 Lab Tuesday 3:00 PM 5:20 PM DS0106",
         "slots": [
           {
@@ -2263,8 +2263,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [I]",
         "status": "Open",
         "capacity": 40,
-        "count": 5,
-        "available_seats": 35,
+        "count": 12,
+        "available_seats": 28,
         "schedule_raw": "Theory Monday 8:00 AM 10:00 AM 9205 Lab Wednesday 8:00 AM 10:20 AM DS0106",
         "slots": [
           {
@@ -2292,8 +2292,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [J]",
         "status": "Open",
         "capacity": 40,
-        "count": 9,
-        "available_seats": 31,
+        "count": 21,
+        "available_seats": 19,
         "schedule_raw": "Theory Tuesday 10:20 AM 12:20 PM 9205 Lab Sunday 10:20 AM 12:40 PM DS0106",
         "slots": [
           {
@@ -2321,8 +2321,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [K]",
         "status": "Open",
         "capacity": 40,
-        "count": 7,
-        "available_seats": 33,
+        "count": 14,
+        "available_seats": 26,
         "schedule_raw": "Theory Wednesday 12:40 PM 2:40 PM 9205 Lab Monday 12:40 PM 3:00 PM DS0106",
         "slots": [
           {
@@ -2350,8 +2350,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [L]",
         "status": "Open",
         "capacity": 40,
-        "count": 0,
-        "available_seats": 40,
+        "count": 4,
+        "available_seats": 36,
         "schedule_raw": "Theory Sunday 8:00 AM 10:00 AM 9206 Lab Tuesday 8:00 AM 10:20 AM DS0107",
         "slots": [
           {
@@ -2379,8 +2379,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [M]",
         "status": "Open",
         "capacity": 40,
-        "count": 23,
-        "available_seats": 17,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Monday 10:20 AM 12:20 PM 9206 Lab Wednesday 10:20 AM 12:40 PM DS0106",
         "slots": [
           {
@@ -2408,8 +2408,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [N]",
         "status": "Open",
         "capacity": 40,
-        "count": 8,
-        "available_seats": 32,
+        "count": 11,
+        "available_seats": 29,
         "schedule_raw": "Theory Tuesday 12:40 PM 2:40 PM 9206 Lab Sunday 12:40 PM 3:00 PM DS0106",
         "slots": [
           {
@@ -2437,8 +2437,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [O]",
         "status": "Open",
         "capacity": 40,
-        "count": 5,
-        "available_seats": 35,
+        "count": 11,
+        "available_seats": 29,
         "schedule_raw": "Theory Wednesday 3:00 PM 5:00 PM 9206 Lab Monday 3:00 PM 5:20 PM DS0106",
         "slots": [
           {
@@ -2466,8 +2466,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [P]",
         "status": "Open",
         "capacity": 40,
-        "count": 4,
-        "available_seats": 36,
+        "count": 7,
+        "available_seats": 33,
         "schedule_raw": "Theory Sunday 10:20 AM 12:20 PM 9206 Lab Tuesday 10:20 AM 12:40 PM DS0106",
         "slots": [
           {
@@ -2495,8 +2495,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [Q]",
         "status": "Open",
         "capacity": 40,
-        "count": 6,
-        "available_seats": 34,
+        "count": 9,
+        "available_seats": 31,
         "schedule_raw": "Theory Monday 12:40 PM 2:40 PM 9206 Lab Wednesday 12:40 PM 3:00 PM DS0107",
         "slots": [
           {
@@ -2524,8 +2524,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [R]",
         "status": "Open",
         "capacity": 40,
-        "count": 6,
-        "available_seats": 34,
+        "count": 7,
+        "available_seats": 33,
         "schedule_raw": "Theory Tuesday 3:00 PM 5:00 PM 9206 Lab Sunday 3:00 PM 5:20 PM DS0107",
         "slots": [
           {
@@ -2553,8 +2553,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [S]",
         "status": "Open",
         "capacity": 40,
-        "count": 0,
-        "available_seats": 40,
+        "count": 3,
+        "available_seats": 37,
         "schedule_raw": "Theory Wednesday 8:00 AM 10:00 AM 9206 Lab Monday 8:00 AM 10:20 AM DS0107",
         "slots": [
           {
@@ -2582,8 +2582,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [T]",
         "status": "Open",
         "capacity": 40,
-        "count": 1,
-        "available_seats": 39,
+        "count": 2,
+        "available_seats": 38,
         "schedule_raw": "Theory Sunday 12:40 PM 2:40 PM 9206 Lab Tuesday 12:40 PM 3:00 PM DS0107",
         "slots": [
           {
@@ -2611,8 +2611,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPILER DESIGN [U]",
         "status": "Open",
         "capacity": 40,
-        "count": 0,
-        "available_seats": 40,
+        "count": 2,
+        "available_seats": 38,
         "schedule_raw": "Theory Tuesday 8:00 AM 10:00 AM 9212 Lab Thursday 8:00 AM 10:20 AM DS0206",
         "slots": [
           {
@@ -2774,8 +2774,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [C]",
         "status": "Open",
         "capacity": 40,
-        "count": 29,
-        "available_seats": 11,
+        "count": 35,
+        "available_seats": 5,
         "schedule_raw": "Lab Sunday 12:40 PM 3:00 PM DN0209",
         "slots": [
           {
@@ -2794,8 +2794,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [D]",
         "status": "Open",
         "capacity": 40,
-        "count": 37,
-        "available_seats": 3,
+        "count": 35,
+        "available_seats": 5,
         "schedule_raw": "Lab Monday 10:20 AM 12:40 PM DN0209",
         "slots": [
           {
@@ -2814,8 +2814,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [E]",
         "status": "Open",
         "capacity": 40,
-        "count": 37,
-        "available_seats": 3,
+        "count": 38,
+        "available_seats": 2,
         "schedule_raw": "Lab Monday 12:40 PM 3:00 PM DN0209",
         "slots": [
           {
@@ -2854,8 +2854,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [G]",
         "status": "Open",
         "capacity": 40,
-        "count": 20,
-        "available_seats": 20,
+        "count": 34,
+        "available_seats": 6,
         "schedule_raw": "Lab Tuesday 8:00 AM 10:20 AM DN0209",
         "slots": [
           {
@@ -2874,8 +2874,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [H]",
         "status": "Open",
         "capacity": 40,
-        "count": 20,
-        "available_seats": 20,
+        "count": 30,
+        "available_seats": 10,
         "schedule_raw": "Lab Monday 10:20 AM 12:40 PM DN0211",
         "slots": [
           {
@@ -2894,8 +2894,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [I]",
         "status": "Open",
         "capacity": 40,
-        "count": 32,
-        "available_seats": 8,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Lab Wednesday 10:20 AM 12:40 PM DN0209",
         "slots": [
           {
@@ -2914,8 +2914,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [J]",
         "status": "Open",
         "capacity": 40,
-        "count": 11,
-        "available_seats": 29,
+        "count": 24,
+        "available_seats": 16,
         "schedule_raw": "Lab Wednesday 8:00 AM 10:20 AM DN0211",
         "slots": [
           {
@@ -2934,8 +2934,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [K]",
         "status": "Open",
         "capacity": 40,
-        "count": 10,
-        "available_seats": 30,
+        "count": 31,
+        "available_seats": 9,
         "schedule_raw": "Lab Sunday 10:20 AM 12:40 PM DN0211",
         "slots": [
           {
@@ -2954,8 +2954,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [L]",
         "status": "Open",
         "capacity": 40,
-        "count": 8,
-        "available_seats": 32,
+        "count": 14,
+        "available_seats": 26,
         "schedule_raw": "Lab Sunday 10:20 AM 12:40 PM DN0210",
         "slots": [
           {
@@ -2974,8 +2974,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [M]",
         "status": "Open",
         "capacity": 40,
-        "count": 8,
-        "available_seats": 32,
+        "count": 13,
+        "available_seats": 27,
         "schedule_raw": "Lab Monday 12:40 PM 3:00 PM DN0210",
         "slots": [
           {
@@ -2994,8 +2994,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [N]",
         "status": "Open",
         "capacity": 40,
-        "count": 29,
-        "available_seats": 11,
+        "count": 36,
+        "available_seats": 4,
         "schedule_raw": "Lab Monday 3:00 PM 5:20 PM DN0210",
         "slots": [
           {
@@ -3014,8 +3014,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [O]",
         "status": "Open",
         "capacity": 40,
-        "count": 9,
-        "available_seats": 31,
+        "count": 12,
+        "available_seats": 28,
         "schedule_raw": "Lab Monday 12:40 PM 3:00 PM DN0211",
         "slots": [
           {
@@ -3034,8 +3034,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [P]",
         "status": "Open",
         "capacity": 40,
-        "count": 6,
-        "available_seats": 34,
+        "count": 12,
+        "available_seats": 28,
         "schedule_raw": "Lab Tuesday 12:40 PM 3:00 PM DN0210",
         "slots": [
           {
@@ -3074,8 +3074,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [R]",
         "status": "Open",
         "capacity": 40,
-        "count": 8,
-        "available_seats": 32,
+        "count": 15,
+        "available_seats": 25,
         "schedule_raw": "Lab Wednesday 10:20 AM 12:40 PM DN0210",
         "slots": [
           {
@@ -3094,8 +3094,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [S]",
         "status": "Open",
         "capacity": 40,
-        "count": 10,
-        "available_seats": 30,
+        "count": 9,
+        "available_seats": 31,
         "schedule_raw": "Lab Wednesday 10:20 AM 12:40 PM DN0211",
         "slots": [
           {
@@ -3114,8 +3114,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER AIDED DESIGN & DRAFTING [T]",
         "status": "Open",
         "capacity": 40,
-        "count": 10,
-        "available_seats": 30,
+        "count": 12,
+        "available_seats": 28,
         "schedule_raw": "Lab Sunday 12:40 PM 3:00 PM DN0211",
         "slots": [
           {
@@ -3141,8 +3141,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [A]",
         "status": "Open",
         "capacity": 40,
-        "count": 24,
-        "available_seats": 16,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Monday 8:00 AM 10:00 AM 9206 Lab Wednesday 8:00 AM 10:20 AM DS0107",
         "slots": [
           {
@@ -3199,8 +3199,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [C]",
         "status": "Open",
         "capacity": 40,
-        "count": 30,
-        "available_seats": 10,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Wednesday 12:40 PM 2:40 PM 9206 Lab Monday 12:40 PM 3:00 PM DS0107",
         "slots": [
           {
@@ -3257,8 +3257,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [E]",
         "status": "Open",
         "capacity": 40,
-        "count": 38,
-        "available_seats": 2,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Monday 10:20 AM 12:20 PM 9207 Lab Wednesday 10:20 AM 12:40 PM DS0107",
         "slots": [
           {
@@ -3286,8 +3286,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [F]",
         "status": "Open",
         "capacity": 40,
-        "count": 6,
-        "available_seats": 34,
+        "count": 23,
+        "available_seats": 17,
         "schedule_raw": "Theory Tuesday 12:40 PM 2:40 PM 9207 Lab Sunday 12:40 PM 3:00 PM DS0107",
         "slots": [
           {
@@ -3315,8 +3315,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [G]",
         "status": "Open",
         "capacity": 40,
-        "count": 11,
-        "available_seats": 29,
+        "count": 14,
+        "available_seats": 26,
         "schedule_raw": "Theory Wednesday 3:00 PM 5:00 PM 9207 Lab Monday 3:00 PM 5:20 PM DS0107",
         "slots": [
           {
@@ -3344,8 +3344,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [H]",
         "status": "Open",
         "capacity": 40,
-        "count": 10,
-        "available_seats": 30,
+        "count": 31,
+        "available_seats": 9,
         "schedule_raw": "Theory Sunday 10:20 AM 12:20 PM 9306 Lab Tuesday 10:20 AM 12:40 PM DN0110",
         "slots": [
           {
@@ -3373,8 +3373,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [I]",
         "status": "Open",
         "capacity": 40,
-        "count": 11,
-        "available_seats": 29,
+        "count": 13,
+        "available_seats": 27,
         "schedule_raw": "Theory Monday 12:40 PM 2:40 PM 9207 Lab Wednesday 12:40 PM 3:00 PM DS0108",
         "slots": [
           {
@@ -3402,8 +3402,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [J]",
         "status": "Open",
         "capacity": 40,
-        "count": 12,
-        "available_seats": 28,
+        "count": 25,
+        "available_seats": 15,
         "schedule_raw": "Theory Tuesday 3:00 PM 5:00 PM 9207 Lab Sunday 3:00 PM 5:20 PM DS0108",
         "slots": [
           {
@@ -3431,8 +3431,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [K]",
         "status": "Open",
         "capacity": 40,
-        "count": 0,
-        "available_seats": 40,
+        "count": 7,
+        "available_seats": 33,
         "schedule_raw": "Theory Wednesday 8:00 AM 10:00 AM 9207 Lab Monday 8:00 AM 10:20 AM DS0108",
         "slots": [
           {
@@ -3460,8 +3460,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [L]",
         "status": "Open",
         "capacity": 40,
-        "count": 15,
-        "available_seats": 25,
+        "count": 13,
+        "available_seats": 27,
         "schedule_raw": "Theory Sunday 12:40 PM 2:40 PM 9210 Lab Tuesday 12:40 PM 3:00 PM DN0112",
         "slots": [
           {
@@ -3489,8 +3489,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [M]",
         "status": "Open",
         "capacity": 40,
-        "count": 6,
-        "available_seats": 34,
+        "count": 15,
+        "available_seats": 25,
         "schedule_raw": "Theory Monday 3:00 PM 5:00 PM 9207 Lab Wednesday 3:00 PM 5:20 PM DS0107",
         "slots": [
           {
@@ -3518,8 +3518,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [N]",
         "status": "Open",
         "capacity": 40,
-        "count": 13,
-        "available_seats": 27,
+        "count": 15,
+        "available_seats": 25,
         "schedule_raw": "Theory Tuesday 8:00 AM 10:00 AM 9207 Lab Sunday 8:00 AM 10:20 AM DS0107",
         "slots": [
           {
@@ -3547,8 +3547,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [O]",
         "status": "Open",
         "capacity": 40,
-        "count": 5,
-        "available_seats": 35,
+        "count": 19,
+        "available_seats": 21,
         "schedule_raw": "Theory Wednesday 10:20 AM 12:20 PM 9207 Lab Monday 10:20 AM 12:40 PM DS0107",
         "slots": [
           {
@@ -3576,8 +3576,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [P]",
         "status": "Open",
         "capacity": 40,
-        "count": 9,
-        "available_seats": 31,
+        "count": 13,
+        "available_seats": 27,
         "schedule_raw": "Theory Sunday 3:00 PM 5:00 PM 9207 Lab Tuesday 3:00 PM 5:20 PM DS0107",
         "slots": [
           {
@@ -3605,8 +3605,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [Q]",
         "status": "Open",
         "capacity": 40,
-        "count": 3,
-        "available_seats": 37,
+        "count": 11,
+        "available_seats": 29,
         "schedule_raw": "Theory Tuesday 10:20 AM 12:20 PM 9202 Lab Sunday 10:20 AM 12:40 PM DS0103",
         "slots": [
           {
@@ -3634,8 +3634,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [R]",
         "status": "Open",
         "capacity": 40,
-        "count": 2,
-        "available_seats": 38,
+        "count": 4,
+        "available_seats": 36,
         "schedule_raw": "Theory Tuesday 12:40 PM 2:40 PM 9310 Lab Sunday 12:40 PM 3:00 PM DN0111",
         "slots": [
           {
@@ -3663,8 +3663,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [S]",
         "status": "Open",
         "capacity": 40,
-        "count": 0,
-        "available_seats": 40,
+        "count": 2,
+        "available_seats": 38,
         "schedule_raw": "Theory Tuesday 8:00 AM 10:00 AM 9304 Lab Sunday 8:00 AM 10:20 AM DN0110",
         "slots": [
           {
@@ -3692,8 +3692,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [T]",
         "status": "Open",
         "capacity": 40,
-        "count": 7,
-        "available_seats": 33,
+        "count": 11,
+        "available_seats": 29,
         "schedule_raw": "Theory Wednesday 12:40 PM 2:40 PM 9202 Lab Monday 12:40 PM 3:00 PM DS0103",
         "slots": [
           {
@@ -3721,8 +3721,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [U]",
         "status": "Open",
         "capacity": 40,
-        "count": 1,
-        "available_seats": 39,
+        "count": 2,
+        "available_seats": 38,
         "schedule_raw": "Theory Monday 3:00 PM 5:00 PM 9302 Lab Thursday 3:00 PM 5:20 PM DS0102",
         "slots": [
           {
@@ -3837,8 +3837,8 @@ window.AIUB_COURSE_DATA = {
         "title": "COMPUTER GRAPHICS [A]",
         "status": "Open",
         "capacity": 40,
-        "count": 0,
-        "available_seats": 40,
+        "count": 1,
+        "available_seats": 39,
         "schedule_raw": "Theory Wednesday 8:00 AM 11:00 AM 2203",
         "slots": [
           {
@@ -3913,8 +3913,8 @@ window.AIUB_COURSE_DATA = {
         "title": "SOFTWARE DEVELOPMENT PROJECT MANAGEMENT [B]",
         "status": "Open",
         "capacity": 40,
-        "count": 10,
-        "available_seats": 30,
+        "count": 13,
+        "available_seats": 27,
         "schedule_raw": "Theory Monday 2:40 PM 4:10 PM 3110 Theory Wednesday 2:40 PM 4:10 PM 3110",
         "slots": [
           {
@@ -4092,10 +4092,10 @@ window.AIUB_COURSE_DATA = {
       {
         "class_id": "01508",
         "title": "SOFTWARE REQUIREMENT ENGINEERING [E]",
-        "status": "Reserved",
+        "status": "Open",
         "capacity": 40,
-        "count": 0,
-        "available_seats": 40,
+        "count": 37,
+        "available_seats": 3,
         "schedule_raw": "Theory Sunday 9:40 AM 11:10 AM 3119 Theory Tuesday 9:40 AM 11:10 AM 3119",
         "slots": [
           {
@@ -4121,10 +4121,10 @@ window.AIUB_COURSE_DATA = {
       {
         "class_id": "01509",
         "title": "SOFTWARE REQUIREMENT ENGINEERING [F]",
-        "status": "Reserved",
+        "status": "Open",
         "capacity": 40,
-        "count": 0,
-        "available_seats": 40,
+        "count": 22,
+        "available_seats": 18,
         "schedule_raw": "Theory Sunday 8:00 AM 9:30 AM 3117 Theory Tuesday 8:00 AM 9:30 AM 3117",
         "slots": [
           {

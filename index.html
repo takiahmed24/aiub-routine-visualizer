@@ -347,6 +347,60 @@
     .class-block .c-code { font-weight: 700; font-family: 'Outfit', sans-serif; }
     .class-block .c-details { font-size: 0.65rem; opacity: 0.9; }
 
+    /* Mobile Responsiveness Rules */
+    @media (max-width: 900px) {
+      header {
+        padding: 0.8rem 1rem;
+        flex-direction: column;
+        gap: 0.8rem;
+        align-items: stretch;
+      }
+      .brand {
+        justify-content: center;
+      }
+      .header-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+      .credit-badge {
+        font-size: 0.75rem;
+        padding: 0.35rem 0.75rem;
+      }
+      .btn-copy {
+        width: 100%;
+        text-align: center;
+        padding: 0.75rem;
+      }
+      .app-layout {
+        display: flex;
+        flex-direction: column;
+        padding: 0.75rem;
+        height: auto;
+        gap: 1rem;
+      }
+      .sidebar {
+        width: 100%;
+        max-height: none;
+      }
+      .timetable-wrapper {
+        padding: 0.75rem;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 12px;
+      }
+      .timetable-grid {
+        min-width: 720px; /* Enables smooth touch scrolling across days on mobile */
+      }
+      .preset-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .preset-btn {
+        padding: 0.75rem 0.5rem; /* Touch friendly height for smartphone fingers */
+        font-size: 0.82rem;
+      }
+    }
+
     /* Toast Notification */
     .toast {
       position: fixed;
